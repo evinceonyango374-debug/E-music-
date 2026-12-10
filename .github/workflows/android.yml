@@ -32,7 +32,8 @@ jobs:
           unzip E-Music-Flutter-Project.zip
           cd E-Music
           flutter create --platforms=android --org com.example .
-          sed -i 's/compileSdk = flutter.compileSdkVersion/compileSdk = 36/' android/app/build.gradle.kts
+          sed -i 's/compileSdk = .*/compileSdk = 36/' android/app/build.gradle.kts
+          sed -i 's/file_picker: .*/file_picker: ^13.6.1/' pubspec.yaml
           flutter pub get
 
       - name: Build release APK
