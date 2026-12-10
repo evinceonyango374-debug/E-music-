@@ -33,7 +33,7 @@ jobs:
           cd E-Music
           flutter create --platforms=android --org com.example .
           sed -i 's/compileSdk = .*/compileSdk = 36/' android/app/build.gradle.kts
-          sed -i 's/file_picker: .*/file_picker: ^13.6.1/' pubspec.yaml
+          sed -i 's/file_picker: .*/file_picker: ^8.1.7/' pubspec.yaml
           flutter pub get
 
       - name: Build release APK
